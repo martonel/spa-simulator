@@ -1,0 +1,3 @@
+mixamo.com-ról letöltjük az animációt skin-nel!
+beállítjuk a rig-et humanoid-ra, és create from this model. -> Apply
+ctrl + d az animáción, így kikerül. Aztán mehet az animator-ba, és törölhetjük a többit

@@ -1,0 +1,11 @@
+{
+    "asset": "fb9d1033490236d4e8ccaaa37a73f008",
+    "fileName": "0198e2bc-723c-71dd-97f6-96dcb20bdea4.pose.json",
+    "prompt": "a person stands still, then sits down in an armchair and rests her hands on the upper of the armchair",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 592247947,
+    "w3CTraceId": "e741bc95b3fbaceee18f21f960f1bd1f",
+    "isTrimmed": false
+}

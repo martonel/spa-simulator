@@ -1,0 +1,11 @@
+{
+    "asset": "fb9d1033490236d4e8ccaaa37a73f008",
+    "fileName": "0198e2ba-65f4-7e8f-a49a-2769d1b287b7.pose.json",
+    "prompt": "a man sits in an armchair and rests his hand on the back of the armchair\r\n",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 1712686144,
+    "w3CTraceId": "a62975bdde4abb0d22439d50de429f46",
+    "isTrimmed": false
+}

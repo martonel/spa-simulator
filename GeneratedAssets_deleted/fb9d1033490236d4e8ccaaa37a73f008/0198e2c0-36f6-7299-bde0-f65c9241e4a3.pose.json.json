@@ -1,0 +1,11 @@
+{
+    "asset": "fb9d1033490236d4e8ccaaa37a73f008",
+    "fileName": "0198e2c0-36f6-7299-bde0-f65c9241e4a3.pose.json",
+    "prompt": "\ra person turns 180 degrees, stands still, then sits down in an armchair and rests her hands on the upper of the armchair",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 1568624905,
+    "w3CTraceId": "65bd1dfb3d9f5beab0b35975a45025bb",
+    "isTrimmed": false
+}

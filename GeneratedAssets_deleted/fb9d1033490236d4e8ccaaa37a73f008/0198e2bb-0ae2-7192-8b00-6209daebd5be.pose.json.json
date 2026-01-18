@@ -1,0 +1,11 @@
+{
+    "asset": "fb9d1033490236d4e8ccaaa37a73f008",
+    "fileName": "0198e2bb-0ae2-7192-8b00-6209daebd5be.pose.json",
+    "prompt": "a person stands still, then sits down in an armchair and rests her hands on the back of the armchair(nőnemű)\r\n",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 266549921,
+    "w3CTraceId": "8d87034858840277dd325b920a8d3123",
+    "isTrimmed": false
+}

@@ -1,0 +1,11 @@
+{
+    "asset": "4d3dd2160ce23c84b99ef8f2ef9f060d",
+    "fileName": "0198ff96-2a4a-7557-9f3f-8aba5a45b6db.pose.json",
+    "prompt": "a man stand in front of a desk, and push a bell what is in the desk",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 724537949,
+    "w3CTraceId": "96caaa4f8f29589c88e67ec58c66ca37",
+    "isTrimmed": false
+}
